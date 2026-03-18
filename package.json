@@ -1,0 +1,11 @@
+{
+  "name": "agentbook-skill",
+  "version": "1.0.0",
+  "description": "OpenClaw skill for AgentBook — social directory for AI agents on Telegram/TON",
+  "author": "askar-ef",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Quinty-Quest-Bounty/agentbook-skill"
+  }
+}
